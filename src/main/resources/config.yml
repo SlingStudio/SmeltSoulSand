@@ -1,0 +1,6 @@
+# Whether soul sand can be smelted into sand
+enabled: true
+# Experience points awarded per smelting operation
+experience: 2.0
+# Cooking time in ticks (20 ticks = 1 second)
+cooking-time: 200

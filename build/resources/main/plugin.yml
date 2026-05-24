@@ -1,0 +1,16 @@
+name: SmeltSoulSand
+version: '1.0-SNAPSHOT'
+
+main: com.daysling.soulsand.SmeltSoulSand
+api-version: '1.21.11'
+load: POSTWORLD
+commands:
+  soulsandsmelting:
+    description: Manage the soul sand smelting recipe
+    usage: /<command> <enable|disable|reload>
+    permission: soulsandsmelting.admin
+
+permissions:
+  soulsandsmelting.admin:
+    description: Allows using the /soulsandsmelting command
+    default: op
